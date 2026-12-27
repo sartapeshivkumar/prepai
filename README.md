@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PrepAI – AI-Powered Interview Preparation Platform
 
 A complete, portfolio-ready full-stack SaaS platform built with **React 18 (Vite + Tailwind CSS + Recharts)**, **Java 17+ / Spring Boot 3 (Spring Security + JWT + JPA/Hibernate)**, and **PostgreSQL**.
@@ -189,3 +190,6 @@ npm run build
 - Containerized code execution integration (e.g., Judge0) replacing `MOCK_SANDBOX`.
 - Email delivery (SMTP/SES) for password resets and weekly progress digests.
 - Multi-language coding practice (Python, JavaScript, C++).
+=======
+# prepai
+>>>>>>> 066402fd0c8ec13ddd0552a81fb06e211be50340
